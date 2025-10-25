@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WIS Demo — Shafi's GitHub Pages Site</title>
+  <meta name="description" content="A tiny demo page made for publishing to GitHub Pages." />
+  <style>
+    :root{ --bg:#0f172a; --card:#0b1220; --accent:#7dd3fc; --muted:#94a3b8 }
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetic
+a Neue',Arial}
+    body{display:grid;place-items:center;background:linear-gradient(180deg,#001219 0%,#0b1020 100%);color:#e6eef8}
+    .card{width:min(880px,94%);padding:2rem;border-radius:14px;background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));box-shadow:0 8px 30px rgba(2,6,23,0.6)}
+    header{display:flex;align-items:center;gap:1rem}
+    .logo{width:68px;height:68px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#60a5fa);display:grid;place-items:center;font-weight:700;color:#022;box-shadow:0 6px 18px rgba(125,211,252,0.08)}
+    h1{margin:0;font-size:1.6rem}
+    p.lead{color:var(--muted);margin-top:0.6rem}
+    .grid{display:grid;grid-template-columns:1fr 220px;gap:1rem;margin-top:1.4rem}
+    .box{background:rgba(255,255,255,0.02);padding:1rem;border-radius:10px}
+    a.btn{display:inline-block;padding:0.55rem 0.9rem;border-radius:10px;text-decoration:none;background:linear-gradient(90deg,#06b6d4,#60a5fa);color:#022;font-weight:700}
+    footer{margin-top:1rem;color:var(--muted);font-size:0.9rem}
+    pre{background:#021226;padding:0.7rem;border-radius:8px;overflow:auto;font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Roboto Mono,Segoe UI Mono}
+    @media(max-width:720px){.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <header>
+      <div class="logo">WIS</div>
+      <div>
+        <h1>WIS Demo — GitHub Pages ready</h1>
+        <p class="lead">A tiny static page you can push to GitHub and publish with Pages. Made for Shafi.</p>
+      </div>
+    </header>
+
+    <div class="grid">
+      <div class="box">
+        <h3>What this file includes</h3>
+        <ul>
+          <li>Semantic HTML structure</li>
+          <li>Responsive CSS (no frameworks)</li>
+          <li>Example content you can edit</li>
+        </ul>
+
+        <h3>Quick snippet</h3>
+        <pre>&lt;h1&gt;Hello from WIS&lt;/h1&gt;</pre>
+
+        <p>Change the text, add files (images, CSS, JS) and then push to GitHub.</p>
+      </div>
+
+      <aside class="box">
+        <h4>Quick links</h4>
+        <p><a class="btn" href="https://github.com/new" target="_blank" rel="noreferrer">Create repo on GitHub</a></p>
+        <p style="margin-top:8px">Tip: name repo like <code>yourname.github.io</code> for a user site (optional).</p>
+      </aside>
+    </div>
+
+    <footer>
+      Steps to publish: create repo → push these files → Settings → Pages → choose branch → wait a few minutes. See GitHub Docs for details.
+    </footer>
+  </div>
+</body>
+</html>
